@@ -1,0 +1,21 @@
+HOW TO RUN — Customer Segmentation Platform
+============================================
+
+Option 1 (easiest):
+    ./run.sh
+
+Option 2 (step by step):
+    1. Install dependencies:   pip install -r requirements.txt
+    2. Run the pipeline:       python3 src/main.py
+       (cleans data, builds RFM features, clusters customers,
+        saves plots + executive summary + model)
+    3. Launch the dashboard:   streamlit run dashboard/app.py
+       Then open http://localhost:8501 in your browser.
+
+Outputs:
+    reports/plots/                       8 interactive charts
+    reports/business_report/executive_summary.md
+    reports/customer_segments.csv        per-customer segments
+    models/segmentation_model.joblib     trained K-Means model
+
+Stop the dashboard with Ctrl+C.
